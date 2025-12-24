@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron/refresh-rates", "schedule": "15 12 * * 4" },
+    { "path": "/api/cron/refresh-city", "schedule": "30 12 * * 4" }
+  ]
+}
